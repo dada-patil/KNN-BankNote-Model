@@ -51,10 +51,6 @@ st.write(
     "Enter the four image measurements below. A K-nearest neighbors model will "
     "estimate whether the note resembles genuine or forged examples in the dataset."
 )
-st.info(
-    "This is a classroom machine-learning demo. It cannot verify a real banknote "
-    "and should not be used for financial decisions."
-)
 
 try:
     data = load_data()
@@ -101,3 +97,6 @@ with st.expander("About this model"):
         )
     )
     st.caption("Class 0 = genuine; class 1 = forged.")
+
+st.markdown("---")
+st.caption("Created by @dada-patil")
